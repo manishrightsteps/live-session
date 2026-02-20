@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #0054B8;
+  --color-brand-light: #2272d4;
+  --color-brand-dark: #003d87;
+  --color-brand-50: #e6f0ff;
+  --color-brand-100: #b3d0ff;
+  --color-surface: #ffffff;
+  --color-muted: #f4f7fb;
+  --color-border: #e2e8f0;
+  --color-text: #0f172a;
+  --color-text-muted: #64748b;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+  --color-info: #3b82f6;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --radius-card: 12px;
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, .08), 0 4px 12px rgba(0, 84, 184, .06);
+  --shadow-elevated: 0 4px 16px rgba(0, 84, 184, .12), 0 1px 4px rgba(0, 0, 0, .08);
+}
+
+
+/* Agora video containers */
+.agora-video-player {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
